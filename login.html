@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Access Memorial</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body id="login">
+
+    <header class="navbar navbar-expand-lg fixed-top bg-white border-bottom py-2 py-lg-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3 m-0" href="#">Memoria</a>
+
+            <button class="navbar-toggler border-0 p-2 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" style="width: 1.25rem; height: 1.25rem;"></span>
+            </button>
+
+            <div class="offcanvas offcanvas-end bg-white" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+                <div class="offcanvas-header border-bottom px-4 py-3">
+                    <h5 class="offcanvas-title fw-bold fs-3" id="offcanvasNavbarLabel">Memoria</h5>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body p-4 p-lg-0 bg-white overflow-y-visible align-items-center">
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-lg-4 gap-2 gap-lg-4 mb-4 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link text-dark fw-medium py-2 py-lg-0" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark fw-medium py-2 py-lg-0" href="layanan.html">Layanan</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark fw-medium py-2 py-lg-0" href="produk.html">Produk</a></li>
+                        <li class="nav-item"><a class="nav-link text-dark fw-medium py-2 py-lg-0" href="login.html">Access Memorial</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="login" class="login-section min-vh-100 d-flex align-items-center justify-content-center p-3" style="background: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.88)),url('assets/img/memorial.jpg') center/cover no-repeat fixed;">
+        <div class="card custom-card border-0 p-4 p-md-5 text-center shadow">
+            <div class="card-body p-0">
+                <small class="text-uppercase tracking-wider text-muted d-block mb-3 small-label">Access Memorial</small>
+                <h1 class="h2 fw-bold mb-3">Masuk ke Memorial</h1>
+                <p class="text-muted mb-4 fs-6 mx-auto" style="max-width: 400px;">Masukkan kode memorial yang Anda
+                    terima untuk melihat memorial digital serta mengirim foto, video, dan ucapan.</p>
+
+                <div class="mb-4">
+                    <input type="text" class="form-control form-control-lg text-center fw-semibold rounded-3 mb-3 custom-input" placeholder="MEM-2026-ABCD">
+                    <a id="go" href="tv.html" class="btn btn-dark w-100 py-3 fw-medium rounded-3 shadow-sm">Masuk Memorial</a>
+                </div>
+
+                <div class="text-muted small help-text">Kode diberikan oleh keluarga atau rumah duka.</div>
+            </div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

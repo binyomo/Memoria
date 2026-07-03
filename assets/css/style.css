@@ -1,48 +1,56 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;700&display=swap');
 
 body {
-  font-family: 'Inter', sans-serif;
-  background-color: #f8f9fa !important;
-  color: #1b1b1b;
-  min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background-color: #f8f9fa !important;
+    color: #1b1b1b;
+    min-height: 100vh;
 }
 
-h1, h2, h3, .navbar-brand, .offcanvas-title {
-  font-family: "Cormorant Garamond", serif !important;
+a {
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand,
+.offcanvas-title {
+    font-family: "Cormorant Garamond", serif !important;
 }
 
 /* Layanan */
 #layanan .small-label {
-  font-size: 0.8rem;
-  letter-spacing: 0.15rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.15rem;
 }
 
 /* Access Memorial */
 #login .small-label {
-  letter-spacing: 0.2rem;
+    letter-spacing: 0.2rem;
 }
 
 #login .help-text {
-  font-size: 0.875rem;
+    font-size: 0.875rem;
 }
 
 #login .login-section {
-  background: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.88)),url('https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat fixed;
+    background: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.88)), url('https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat fixed;
 }
 
 #login .custom-card {
-  width: 100%;
-  max-width: 520px;
-  background: rgba(255, 255, 255, 0.75) !important;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.5) !important;
-  border-radius: 28px !important;
+    width: 100%;
+    max-width: 520px;
+    background: rgba(255, 255, 255, 0.75) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+    border-radius: 28px !important;
 }
 
 #login .custom-input {
-  padding: 15px 20px !important;
-  letter-spacing: 0.2rem;
+    padding: 15px 20px !important;
+    letter-spacing: 0.2rem;
 }
 
 #produk .wrap {
@@ -116,4 +124,166 @@ h1, h2, h3, .navbar-brand, .offcanvas-title {
     #produk .item {
         grid-template-columns: 1fr
     }
+}
+
+/* Booking */
+#booking .hero {
+    padding: 70px 0 35px;
+    text-align: center;
+}
+
+#booking .hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 58px;
+    font-weight: 700;
+}
+
+#booking .hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #666;
+}
+
+#booking .booking-card {
+    background: #fff;
+    border: none;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .06);
+}
+
+#booking .section-title {
+    font-weight: 600;
+    margin-bottom: 14px;
+}
+
+#booking .option {
+    border: 1px solid #ddd;
+    border-radius: 18px;
+    padding: 20px;
+    height: 100%;
+    cursor: pointer;
+    transition: .2s;
+}
+
+#booking .option.active {
+    border: 2px solid #111;
+}
+
+#booking .theme {
+    border: 1px solid #ddd;
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    cursor: pointer;
+    transition: .2s;
+    background: #fafafa;
+}
+
+#booking .theme:hover,
+#booking .option:hover {
+    transform: translateY(-2px);
+}
+
+#booking .upload {
+    border: 2px dashed #d3d3d3;
+    border-radius: 18px;
+    padding: 42px;
+    text-align: center;
+    color: #777;
+    background: #fafafa;
+}
+
+#booking .btn-memoria {
+    background: #111;
+    color: #fff;
+    border-radius: 50px;
+    padding: 14px;
+    font-weight: 600;
+}
+
+#booking .btn-memoria:hover {
+    background: #222;
+    color: #fff;
+}
+
+/* Coming Soon */
+#soon {
+    background: #f5f4f1;
+    font-family: Inter, sans-serif;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+#soon .bg-circle {
+    position: absolute;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: #ece8e1;
+    filter: blur(80px);
+    z-index: 0;
+}
+
+#soon .bg-circle.one {
+    top: -120px;
+    left: -120px;
+}
+
+#soon .bg-circle.two {
+    bottom: -160px;
+    right: -120px;
+}
+
+#soon .card-coming {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+    width: 92%;
+    background: rgba(255, 255, 255, .82);
+    backdrop-filter: blur(12px);
+    border: none;
+    border-radius: 28px;
+    padding: 70px 40px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .06);
+    text-align: center;
+}
+
+#soon .logo {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+#soon h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    margin-bottom: 18px;
+}
+
+#soon p {
+    max-width: 520px;
+    margin: auto;
+    color: #666;
+    line-height: 1.8;
+}
+
+#soon .badge-soft {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 999px;
+    background: #111;
+    color: #fff;
+    margin-bottom: 30px;
+    letter-spacing: .12rem;
+    font-size: .78rem;
+}
+
+#soon .btn-outline-dark {
+    margin-top: 34px;
+    padding: .9rem 2rem;
+    border-radius: 999px;
 }
